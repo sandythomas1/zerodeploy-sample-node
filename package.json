@@ -1,0 +1,13 @@
+{
+  "name": "zerodeploy-example-node",
+  "version": "1.0.0",
+  "description": "Minimal Node.js hello-world that honors the $PORT contract, deployable by ZeroDeploy with no Dockerfile.",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
